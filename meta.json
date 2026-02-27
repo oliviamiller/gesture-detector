@@ -1,0 +1,30 @@
+{
+  "$schema": "https://dl.viam.dev/module.schema.json",
+  "module_id": "viam:hand-gesture",
+  "visibility": "public",
+  "url": "",
+  "description": "Modular vision service: wave-detector",
+  "applications": null,
+  "markdown_link": "README.md",
+    "models": [
+    {
+      "api": "rdk:service:vision",
+      "model": "viam:hand-gesture:wave-detector",
+      "markdown_link": "",
+      "short_description": ""
+    }
+  ],
+  "entrypoint": "dist/main",
+  "first_run": "",
+  "build": {
+    "build": "./build.sh",
+    "setup": "./setup.sh",
+    "path": "dist/archive.tar.gz",
+    "arch": [
+      "linux/amd64",
+      "linux/arm64",
+      "darwin/arm64",
+      "windows/amd64"
+    ]
+  }
+}

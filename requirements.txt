@@ -1,0 +1,6 @@
+
+viam-sdk==0.71.0
+
+typing-extensions
+mediapipe
+numpy<2.0
