@@ -169,3 +169,7 @@ reload-*/
 
 # Large model files — downloaded at build time
 *.task
+
+# Build artifacts
+module.tar.gz
+dist/
